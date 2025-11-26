@@ -1,0 +1,25 @@
+CREATE DATABASE imobiliaria;
+USE imobiliaria;
+
+
+CREATE TABLE clientes (
+    id_cliente INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    cpf VARCHAR(14) UNIQUE NOT NULL, 
+    endereco VARCHAR(150),
+    cidade VARCHAR(80),
+    bairro VARCHAR(80)
+);
+
+CREATE TABLE imoveis (
+    id_imovel INT AUTO_INCREMENT PRIMARY KEY,
+    tipo VARCHAR(50) NOT NULL,
+    finalidade VARCHAR(10) NOT NULL,
+    localizacao VARCHAR(150) NOT NULL,
+    area_construida DECIMAL(10, 2),
+    area_terreno DECIMAL(10, 2),
+    quartos INT,
+    banheiros INT,
+    garagens INT,
+    descricao TEXT
+);
